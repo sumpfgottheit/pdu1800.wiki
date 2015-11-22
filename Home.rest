@@ -3,12 +3,8 @@ Install on Raspberry PI
 #######################
 
 #. Install Debian Wheezy as advised in the Documentation. The Jessie Image did not work for me.
-#. When booted the first time, open a terminal
-#. type ``sudo raspi-config`` and
-#. set "Boot Options" - "Console"
-#. set the hostname under "advanced options"
-#. reboot and login using the username "pi" and the password "pi"
-#. change the password using the ``password`` command
+#. the ``raspi-config`` is started.
+#. Go to the initial configuration and be sure to start into the console
 
 From now on, we are working from the command line. 
 
