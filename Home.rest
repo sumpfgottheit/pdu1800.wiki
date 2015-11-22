@@ -2,7 +2,7 @@
 Install on Raspberry PI
 #######################
 
-#. Install Debian Jessie as advised in the Documentation
+#. Install Debian Wheezy as advised in the Documentation. The Jessie Image did not work for me.
 #. When booted the first time, open a terminal
 #. type ``sudo raspi-config`` and
 #. set "Boot Options" - "Console"
@@ -23,6 +23,8 @@ Enable the RPi-Display
 ----------------------
 
 To begin with, we start with an rpi-update: ``sudo rpi-update``.
+
+Edit the ``/boot/configuration.txt``and set the parameters ``console size`` to 320x240, the dimensions of the display. You me set it to higher dimensions - it will be scaled.
 
 Go here: https://github.com/watterott/RPi-Display/blob/master/docu/FBTFT-Install.md and do the automatic installation. This will take a while. I did say "calibrate now", but it didn't work. Nevertheless, the raspberry came up using the display after the reboot. 
 
