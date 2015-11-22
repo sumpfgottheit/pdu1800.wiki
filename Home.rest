@@ -17,3 +17,13 @@ Enable wlan
 -----------
 
 Enable the wlan as described in https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md .
+
+----------------------
+Enable the RPi-Display
+----------------------
+
+To begin with, we start with an rpi-update: ``sudo rpi-update``.
+
+Go here: https://github.com/watterott/RPi-Display/blob/master/docu/FBTFT-Install.md and do the automatic installation. This will take a while. I did say "calibrate now", but it didn't work. Nevertheless, the raspberry came up using the display after the reboot. 
+
+Calibrate the display using ``TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen sudo ts_calibrate``.
