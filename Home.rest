@@ -2,26 +2,11 @@
 Install on Raspberry PI
 #######################
 
-#. Install Debian Wheezy as advised in the Documentation. The Jessie Image did not work for me.
-#. the ``raspi-config`` is started.
-#. Go to the initial configuration and be sure to start into the console
+The wiki in https://github.com/watterott/RPi-Display contains various information about the display. Use the latest WHEEZY image, http://www.watterott.net/fbtft/2015-05-05-raspbian-2015-05-24-fbtft-rpi-display.zip, for the raspberry.
 
-From now on, we are working from the command line. 
+pygame and touchscreen don't work correctly in jessie. See https://forums.adafruit.com/viewtopic.php?f=47&t=76169&p=404358 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=798160
 
------------
-Enable wlan
------------
-
-Enable the wlan as described in https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md .
-
-----------------------
-Enable the RPi-Display
-----------------------
-
-To begin with, we start with an rpi-update: ``sudo rpi-update``.
-
-Edit the ``/boot/configuration.txt``and set the parameters ``console size`` to 320x240, the dimensions of the display. You me set it to higher dimensions - it will be scaled.
-
-Go here: https://github.com/watterott/RPi-Display/blob/master/docu/FBTFT-Install.md and do the automatic installation. This will take a while. I did say "calibrate now", but it didn't work. Nevertheless, the raspberry came up using the display after the reboot. 
+#. Install pi from the given image.
+#. Enable the wlan as described in https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md .
 
 Calibrate the display using ``TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen sudo ts_calibrate``.
