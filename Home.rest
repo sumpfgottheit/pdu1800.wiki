@@ -12,6 +12,6 @@ pygame and touchscreen don't work correctly in jessie. See https://forums.adafru
 #. ``sudo apt-get install libts-bin evtest xinput python-dev python-pip``
 #. ``sudo easy_install-2.7 pip``
 #. ``sudo pip-2.7 install evade``
-#. Run `sudo evtest` to find out which exentX is your touchscreen. In my system it is ``event2``
+#. Run ``sudo evtest`` to find out which exentX is your touchscreen. In my system it is ``event2``
 #.  Calibrate the display using ``TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/eventX sudo ts_calibrate``.
 
