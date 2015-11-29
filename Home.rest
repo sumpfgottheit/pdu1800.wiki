@@ -8,5 +8,9 @@ pygame and touchscreen don't work correctly in jessie. See https://forums.adafru
 
 #. Install pi from the given image.
 #. Enable the wlan as described in https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md .
+#. `sudo apt-get update`
+#. `sudo apt-get install libts-bin evtest xinput python-dev python-pip`
+#. `sudo easy_install-2.7 pip`
+#. `sudo pip-2.7 install evdev`
 
 Calibrate the display using ``TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen sudo ts_calibrate``.
