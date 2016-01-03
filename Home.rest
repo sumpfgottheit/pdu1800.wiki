@@ -15,3 +15,17 @@ pygame and touchscreen don't work correctly in jessie. See https://forums.adafru
 #. Run ``sudo evtest`` to find out which exentX is your touchscreen. In my system it is ``event2``
 #.  Calibrate the display using ``TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/eventX sudo ts_calibrate``.
 
+The Display should work now and the touchscreen can be used. Now lets install die PDU1800. Again, everything is meant to be run as ``pi`` (or any other non-root-user)
+
+#. ``sudo pip-2.7 install pygame``
+#. ``git clone https://github.com/sumpfgottheit/pdu1800.git``. This will create a directory ``pdu1800``
+#. ``cd pdu1800``
+#. Run the PDU1800 with the command ``sudo python main.py``
+
+That's it. Touch the screen to be able to quit the program or to shutdown the entire pi. If you want to run the program at **startup**, add the following lines to the file ``/etc/rc.local`` **before** the ``exit 0``.
+
+    cd /home/pi/pdu1800
+
+    nohup python main.py &
+
+
