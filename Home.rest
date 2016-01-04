@@ -22,10 +22,9 @@ The Display should work now and the touchscreen can be used. Now lets install di
 #. ``cd pdu1800``
 #. Run the PDU1800 with the command ``sudo python main.py``
 
-That's it. Touch the screen to be able to quit the program or to shutdown the entire pi. If you want to run the program at **startup**, add the following lines to the file ``/etc/rc.local`` **before** the ``exit 0``.
+That's it. Touch the screen to be able to quit the program or to shutdown the entire pi. If you want to run the program at **startup**, add the following lines to the file ``/etc/rc.local`` **before** the ``exit 0``::
 
     cd /home/pi/pdu1800
-
-    nohup python main.py &
+    nohup python main.py >/tmp/pdu1800.out 2>&1 &
 
 
