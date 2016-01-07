@@ -2,6 +2,8 @@
 Install on Raspberry PI
 #######################
 
+I have only tried it on a Raspberry2. I don't know how the older ones or the Zero behave. I actually tried to make it work with the Zero, but the Touchscreen didn't work under pygame, but that's maybe due to my horrible soldering skills. The display actually did show the boot process....
+
 The wiki in https://github.com/watterott/RPi-Display contains various information about the display. Use the latest WHEEZY image, http://www.watterott.net/fbtft/2015-05-05-raspbian-2015-05-24-fbtft-rpi-display.zip, for the raspberry.
 
 pygame and touchscreen don't work correctly in jessie. See https://forums.adafruit.com/viewtopic.php?f=47&t=76169&p=404358 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=798160
@@ -26,5 +28,4 @@ That's it. Touch the screen to be able to quit the program or to shutdown the en
 
     cd /home/pi/pdu1800
     nohup python main.py >/tmp/pdu1800.out 2>&1 &
-
 
